@@ -40,8 +40,6 @@ This project provides a command-line interface over UART for configuring and mon
 
 ## UART Command Set
 
-## UART Command Set
-
 | Command          | Description                                            |
 |------------------|-------------------------------------------------------|
 | `help`           | Show help and available commands                      |

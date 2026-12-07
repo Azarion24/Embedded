@@ -16,7 +16,7 @@ This project demonstrates a **real-time signal processing chain** on the STM32L4
 - **Ping-pong buffering** using **DMA** for minimal latency.
 - Control and diagnostics via **UART** (text commands).
 
-The project utilizes the **CMSIS-DSP library** for signal operations (scaling, FIR filtering)[1].
+The project utilizes the **CMSIS-DSP library** for signal operations (scaling, FIR filtering).
 
 ---
 
@@ -64,4 +64,5 @@ Commands are entered via a UART terminal (e.g., PuTTY, RealTerm):
 
 - **STM32L4 HAL/LL drivers**
 - **CMSIS-DSP** (included in the project)
-- ARM toolchain (e.g., STM32CubeIDE, arm
+- ARM toolchain (e.g., STM32CubeIDE or arm-none-eabi-gcc)
+

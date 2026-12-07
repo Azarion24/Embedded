@@ -1,0 +1,6 @@
+# Build output (STM32CubeIDE / CCS)
+Debug/
+Release/
+*.o
+*.elf
+*.map

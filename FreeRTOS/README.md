@@ -79,7 +79,7 @@ Interact with the system via UART (9600 baud, 8N1). Supported commands:
 
 ## Example UART Session
 
-```START LED
+```
 > START LED
 LED blinking started
 > SET PERIOD 500
